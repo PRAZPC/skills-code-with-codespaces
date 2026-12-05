@@ -1,7 +1,8 @@
+cat > .devcontainer/postCreate.sh <<'EOF'
 #!/bin/bash
 
 sudo apt-get update
-sudo apt-get install -y sl
-
-echo 'export PATH=$PATH:/usr/games' >> ~/.bashrc
-echo 'export PATH=$PATH:/usr/games' >> ~/.zshrc
+sudo apt-get install sl
+echo "export PATH=\$PATH:/usr/games" >> ~/.bashrc
+echo "export PATH=\$PATH:/usr/games" >> ~/.zshrc
+EOF
